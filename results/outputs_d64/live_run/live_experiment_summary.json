@@ -1,0 +1,94 @@
+{
+  "device": "cpu",
+  "data_mode": "elliptic_pp:./elliptic_pp",
+  "seed": 42,
+  "n_seeds": 6,
+  "epochs": 30,
+  "raw_dim": 182,
+  "selected_dim": 64,
+  "raw_mean_jsd": 0.0575,
+  "selected_mean_jsd": 0.0472,
+  "jsd_reduction_pct": 17.88,
+  "theorem1_dependence_diagnostic": {
+    "mean_abs_corr_selected": 0.1042,
+    "max_abs_corr_selected": 0.9829,
+    "note": "Lower pairwise redundancy supports smaller marginal-vs-joint dependence gap Delta_dep."
+  },
+  "n_test_target": 3800,
+  "anomalies_in_test": 559,
+  "auc_roc": 0.9666,
+  "auc_pr": 0.8867,
+  "macro_f1": 0.8952,
+  "mcc": 0.7906,
+  "fpr_at_95_tpr": 0.2018,
+  "inference_ms_per_tx": 0.3604,
+  "wall_time_sec": 1391.38,
+  "trained_xai_audit": {
+    "target_tx_index": 1263,
+    "risk_probability": 0.8783,
+    "comprehensiveness_top3": 0.0429,
+    "sufficiency_top3": 0.0,
+    "kendall_tau_shap_ig": 0.9556,
+    "shap_completeness_err": 5.179003892408218e-10
+  },
+  "comparison": [
+    {
+      "model": "Source-Only LogReg\n(Raw D=182)",
+      "auc_roc": 0.9552,
+      "auc_pr": 0.7626,
+      "macro_f1": 0.863,
+      "mcc": 0.7273,
+      "fpr_at_95_tpr": 0.1802
+    },
+    {
+      "model": "DA-GAT-Trans\n(w/o MC-MIFF, D=182)",
+      "auc_roc": 0.9781,
+      "auc_pr": 0.9289,
+      "macro_f1": 0.9181,
+      "mcc": 0.8366,
+      "fpr_at_95_tpr": 0.0978
+    },
+    {
+      "model": "XAI-CC-DTL-MIFF\n(d=64)",
+      "auc_roc": 0.9666,
+      "auc_pr": 0.8867,
+      "macro_f1": 0.8952,
+      "mcc": 0.7906,
+      "fpr_at_95_tpr": 0.2018
+    }
+  ],
+  "multiseed_stats": {
+    "n_seeds": 6,
+    "source": "real_live_multiseed_runs",
+    "mean_std_auc_pr": {
+      "full_xai_cc_dtl_miff": {
+        "mean": 0.8905,
+        "std": 0.0121
+      },
+      "dagattrans_no_mcmiff": {
+        "mean": 0.9086,
+        "std": 0.0124
+      },
+      "source_only_logreg": {
+        "mean": 0.7626,
+        "std": 0.0
+      }
+    },
+    "wilcoxon_full_vs_no_mcmiff": {
+      "W": 1.0,
+      "p_value": 0.0625,
+      "mean_diff": -0.0181,
+      "cohens_d": -1.091
+    },
+    "wilcoxon_full_vs_logreg": {
+      "W": 0.0,
+      "p_value": 0.03125,
+      "mean_diff": 0.1279,
+      "cohens_d": 10.58
+    },
+    "friedman_3model": {
+      "chi2": 10.333,
+      "p_value": 0.005703548998007417
+    }
+  }
+}

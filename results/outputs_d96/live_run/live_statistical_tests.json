@@ -1,0 +1,34 @@
+{
+  "n_seeds": 6,
+  "source": "real_live_multiseed_runs",
+  "mean_std_auc_pr": {
+    "full_xai_cc_dtl_miff": {
+      "mean": 0.8863,
+      "std": 0.013
+    },
+    "dagattrans_no_mcmiff": {
+      "mean": 0.9086,
+      "std": 0.0124
+    },
+    "source_only_logreg": {
+      "mean": 0.7626,
+      "std": 0.0
+    }
+  },
+  "wilcoxon_full_vs_no_mcmiff": {
+    "W": 3.0,
+    "p_value": 0.15625,
+    "mean_diff": -0.0223,
+    "cohens_d": -1.057
+  },
+  "wilcoxon_full_vs_logreg": {
+    "W": 0.0,
+    "p_value": 0.03125,
+    "mean_diff": 0.1237,
+    "cohens_d": 9.48
+  },
+  "friedman_3model": {
+    "chi2": 9.333,
+    "p_value": 0.00940356255149523
+  }
+}

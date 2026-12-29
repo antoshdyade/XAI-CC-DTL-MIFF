@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental scripts in your research, please cite the accompanying manuscript."
+title: "XAI-CC-DTL-MIFF: Explainable Cross-Chain Abnormal Transaction Detection via Deep Transfer Learning and Multi-Criteria Mutual Information Feature Fusion"
+version: 1.0.0
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/antoshdyade/XAI-CC-DTL-MIFF"
+authors:
+  - family-names: "Dyade"
+    given-names: "Antosh Madappa"
+    email: "antosh.dyade@gmail.com"
+    orcid: "https://orcid.org/0009-0004-2807-4658"
+  - family-names: "Potharaju"
+    given-names: "Sai Prasad"
+    orcid: "https://orcid.org/0000-0002-7511-6855"
+keywords:
+  - blockchain security
+  - cross-chain anomaly detection
+  - deep transfer learning
+  - mutual information feature selection
+  - explainable AI
+  - elliptic++

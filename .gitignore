@@ -1,0 +1,25 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Raw third-party datasets (do not commit)
+elliptic_pp/*.csv
+datasets/*.csv
+xchain_data/*.csv
+
+# Large temporary run logs & archives
+*.log
+*.tar.gz
+*.zip
+nohup.out
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,72 @@
+{
+  "target_tx_index": 600,
+  "risk_probability": 0.9038,
+  "baseline_probability": 0.8506,
+  "comprehensiveness_top3": 0.0521,
+  "sufficiency_top3": 0.0002,
+  "kendall_tau_shap_ig": 1.0,
+  "shap_completeness_err": 1.509832037172032e-09,
+  "ig_completeness_err": 1.6354024410247803e-06,
+  "attributions": [
+    {
+      "feature": "Local_feature_49",
+      "z_value": -0.422,
+      "shap": -0.00326,
+      "ig": -0.00328
+    },
+    {
+      "feature": "Local_feature_53",
+      "z_value": -1.107,
+      "shap": 0.02006,
+      "ig": 0.02024
+    },
+    {
+      "feature": "Local_feature_25",
+      "z_value": -0.355,
+      "shap": 0.00279,
+      "ig": 0.00267
+    },
+    {
+      "feature": "Local_feature_41",
+      "z_value": -0.453,
+      "shap": -0.00429,
+      "ig": -0.00416
+    },
+    {
+      "feature": "Local_feature_55",
+      "z_value": -1.024,
+      "shap": 0.02793,
+      "ig": 0.02798
+    },
+    {
+      "feature": "Local_feature_2",
+      "z_value": -0.13,
+      "shap": 0.00214,
+      "ig": 0.00199
+    },
+    {
+      "feature": "Local_feature_61",
+      "z_value": -0.419,
+      "shap": 0.00471,
+      "ig": 0.0048
+    },
+    {
+      "feature": "Local_feature_29",
+      "z_value": -0.348,
+      "shap": 0.00082,
+      "ig": 0.00084
+    },
+    {
+      "feature": "Local_feature_77",
+      "z_value": -0.504,
+      "shap": 0.00251,
+      "ig": 0.00243
+    },
+    {
+      "feature": "Local_feature_59",
+      "z_value": -0.43,
+      "shap": -0.00019,
+      "ig": -0.00028
+    }
+  ]
+}
